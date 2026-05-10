@@ -1,0 +1,328 @@
+
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>النشرة الإخبارية المدرسية</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Cairo', sans-serif;
+    }
+
+    body {
+      background: #f4f7fb;
+      color: #222;
+      line-height: 1.8;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f4c81, #1b7bc2);
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    header h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 18px;
+      opacity: 0.9;
+    }
+
+    nav {
+      background: white;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #0f4c81;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #1b7bc2;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 40px auto;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+      align-items: center;
+      margin-bottom: 50px;
+    }
+
+    .hero img {
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    }
+
+    .hero-text {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    }
+
+    .hero-text h2 {
+      color: #0f4c81;
+      margin-bottom: 15px;
+      font-size: 30px;
+    }
+
+    section {
+      margin-bottom: 50px;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #0f4c81;
+      font-size: 32px;
+      position: relative;
+    }
+
+    .section-title::after {
+      content: "";
+      width: 90px;
+      height: 4px;
+      background: #1b7bc2;
+      display: block;
+      margin: 10px auto;
+      border-radius: 10px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 5px 12px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      color: #0f4c81;
+      margin-bottom: 10px;
+    }
+
+    .news-box {
+      background: white;
+      padding: 25px;
+      border-radius: 18px;
+      box-shadow: 0 5px 12px rgba(0,0,0,0.08);
+    }
+
+    ul {
+      padding-right: 20px;
+    }
+
+    ul li {
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: #0f4c81;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 40px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      background: #1b7bc2;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #0f4c81;
+    }
+
+    @media(max-width:768px){
+      header h1 {
+        font-size: 30px;
+      }
+
+      .hero-text h2 {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>النشرة الإخبارية المدرسية</h1>
+    <p>بوابتك لمتابعة أخبار المدرسة والأنشطة والفعاليات</p>
+  </header>
+
+  <nav>
+    <a href="#about">عن النشرة</a>
+    <a href="#news">الأخبار</a>
+    <a href="#activities">الأنشطة</a>
+    <a href="#tips">النصائح</a>
+  </nav>
+
+  <div class="container">
+
+    <section class="hero" id="about">
+      <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=1200&auto=format&fit=crop" alt="طلاب في المدرسة">
+
+      <div class="hero-text">
+        <h2>مرحبًا بكم في النشرة الإخبارية</h2>
+        <p>
+          تهدف النشرة الإخبارية المدرسية إلى عرض أخبار المدرسة والأنشطة الطلابية والإنجازات بطريقة جميلة ومنظمة.
+          كما تساعد على تنمية مهارات الطلاب في الكتابة والتصميم والعمل الجماعي.
+        </p>
+
+        <a href="#news" class="btn">عرض الأخبار</a>
+      </div>
+    </section>
+
+    <section id="news">
+      <h2 class="section-title">أحدث الأخبار</h2>
+
+      <div class="cards">
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop" alt="مسابقة ثقافية">
+          <div class="card-content">
+            <h3>مسابقة ثقافية</h3>
+            <p>
+              أقامت المدرسة مسابقة ثقافية بين الصفوف بهدف تنمية المعلومات العامة وروح المنافسة.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?q=80&w=1200&auto=format&fit=crop" alt="أنشطة مدرسية">
+          <div class="card-content">
+            <h3>أنشطة مدرسية</h3>
+            <p>
+              شارك الطلاب في العديد من الأنشطة الفنية والرياضية التي ساعدت على اكتشاف المواهب.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=1200&auto=format&fit=crop" alt="إنجازات الطلاب">
+          <div class="card-content">
+            <h3>إنجازات الطلاب</h3>
+            <p>
+              حقق عدد من الطلاب مراكز متقدمة في المسابقات العلمية والثقافية على مستوى المدرسة.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="activities">
+      <h2 class="section-title">الأنشطة المدرسية</h2>
+
+      <div class="news-box">
+        <ul>
+          <li>تنظيم رحلات تعليمية وترفيهية للطلاب.</li>
+          <li>إقامة معارض فنية وعلمية داخل المدرسة.</li>
+          <li>تنفيذ مسابقات رياضية وثقافية متنوعة.</li>
+          <li>تقديم برامج توعوية وصحية للطلاب.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="tips">
+      <h2 class="section-title">نصائح وإرشادات</h2>
+
+      <div class="cards">
+
+        <div class="card">
+          <div class="card-content">
+            <h3>نصائح للمذاكرة</h3>
+            <p>
+              خصص وقتًا يوميًا للمراجعة واحرص على تنظيم وقتك لتحقيق أفضل النتائج.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h3>الصحة المدرسية</h3>
+            <p>
+              حافظ على تناول الطعام الصحي وشرب الماء بانتظام أثناء اليوم الدراسي.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h3>الحفاظ على البيئة</h3>
+            <p>
+              حافظ على نظافة المدرسة وشارك في حملات التوعية البيئية.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>
+      © 2026 النشرة الإخبارية المدرسية | جميع الحقوق محفوظة
+    </p>
+  </footer>
+
+</body>
+</html>
